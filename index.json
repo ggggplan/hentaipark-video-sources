@@ -1,5 +1,5 @@
 {
-  "name": "HentaiPark 视频站（精选）",
+  "name": "HentaiPark 视频站（①+② 合并）",
   "apiVersion": 2,
   "sources": [
     {
@@ -12,7 +12,10 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "f31e646613c1e74e9c23ac5ac4babc46845abe7aa858a0b28732b1c84950a4e5",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/allsexxxx.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/allsexxxx.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "avbebecn",
@@ -24,7 +27,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "3ff1413ac23b79abe5e2c72664e85df5828b689f817a33db8de6428c4200524d",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/avbebecn.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/avbebecn.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "avbebeorg",
@@ -36,7 +42,11 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "67981cd2f4512da873850b22aeacacff2b2cbe25b587c58e56563049da79dd29",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/avbebeorg.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/avbebeorg.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "beachvoyeurclipscom",
@@ -48,7 +58,11 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "81f68eadb2280239bd584c51b849aff641184e8c163d1e3807ea3a904dc409b1",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/beachvoyeurclipscom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/beachvoyeurclipscom.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "buddyporncom",
@@ -60,7 +74,10 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "4f678b5abef19971bce9865ff8c3134933d0e0b199e2fe6ae10836452632b98c",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/buddyporncom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/buddyporncom.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "cartoonpornpro",
@@ -72,7 +89,11 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "604c40672b19206ba407108ed5634a1765a6689217b40d36dfb58bc96a102a5b",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/cartoonpornpro.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/cartoonpornpro.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "eighteen_av",
@@ -84,7 +105,11 @@
       "description": "繁中AV目录，中文字幕、无码、素人与里番；播放走应用内网页",
       "apiVersion": 2,
       "sha256": "3519e06c9f018816827b342bcf26a307a3c861b533b2c286121a1c73d4525154",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/eighteen_av.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/eighteen_av.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "fapgoatcom",
@@ -96,7 +121,10 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "b6d2f6ea05113ec90db505d663acee631640c61ca02ac1d1d96bbf67b69737fd",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/fapgoatcom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/fapgoatcom.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "fapleakcom",
@@ -108,7 +136,10 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "2fefa9fdfaa3aaf0d090c1bbbdc0f657bdbbf16ca35acf56ec0f3a03dc6d3530",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/fapleakcom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/fapleakcom.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "gay4camcom",
@@ -120,7 +151,10 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "d68b72321377882901192485f6611a33b040353e872de44ab500512b102909b2",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/gay4camcom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/gay4camcom.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "gayhubcom",
@@ -132,7 +166,10 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "1a5bc6f2eaa7bd5c1e0714b67bfdcdf6d0f78de8d5421bb3bf4e4b222a666aa4",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/gayhubcom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/gayhubcom.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "gayhubporn",
@@ -144,7 +181,10 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "03d83e468025f96c76a07fa1f9ff033d32d696971b401241775e176f694cdbad",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/gayhubporn.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/gayhubporn.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "gayxnowcom",
@@ -156,7 +196,10 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "56770bebece44cf9fae1887aaca7d8879b320e269ffb9cfb30785d8f08de6998",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/gayxnowcom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/gayxnowcom.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "heiliao",
@@ -168,7 +211,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "b4405f52b0d99cba853dd43b5ec69c799f7ea80edd4a56a03ca4fa427963e8be",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/heiliao.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/heiliao.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "hollywoodwhorescom",
@@ -180,7 +226,10 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "026a3a69aef3bc3f88e6803ff288c498c149877993d44b18a7d7eacebaa5f4eb",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/hollywoodwhorescom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/hollywoodwhorescom.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "javmovcom",
@@ -192,7 +241,11 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "9928d5474e763b8b71f19dcc7963da7f2e0f97a18e2d163a947e4c5f44e02cda",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/javmovcom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/javmovcom.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "jiuse100",
@@ -204,7 +257,11 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "fa7ee5a62c1069f627fd74c1e6e4c04e62f0f285a3eddbdc7b48fb0f11bfdd65",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse100.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse100.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "jiuse51",
@@ -216,7 +273,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "485259ec719797c0420f3c4b9f8eb0de61682106f65726a77b1ef6a0b9dc851f",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse51.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse51.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse52",
@@ -228,7 +288,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "b61bba21dcb7ed6617aeceb2094dd953c42146b5c17d3d60c0404872124e15f1",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse52.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse52.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse53",
@@ -240,7 +303,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "b59f717dffd0595efb13d9c76023592278592e19c1a0e7280707615189afa313",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse53.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse53.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse54",
@@ -252,7 +318,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "73b78512337bc8932f7be6c1f09a5cd759960188a7d84508cafd45578334118e",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse54.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse54.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse55",
@@ -264,7 +333,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "f17b73786bf606b7dc604b9010f081c3e693cb5f2e02eb8d1c1715d90889e540",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse55.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse55.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse56",
@@ -276,7 +348,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "d807334d7ad87bbddf2357bd29065134544fdbc55553382b940898914242c3a8",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse56.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse56.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse57",
@@ -288,7 +363,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "ee48f362009cdee74e5976ef7445d07084584c71c19769d03f4d94e1e24186da",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse57.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse57.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse58",
@@ -300,7 +378,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "691c8d3f3c1e119f7762884c6fbc3f6fd31522353d47289cc2a78ce0fcdf7fa2",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse58.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse58.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse59",
@@ -312,7 +393,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "f850077fc2c674be599ebb63c45bd392b04e27dfce90fc7e89e629b98fb11838",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse59.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse59.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse60",
@@ -324,7 +408,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "05a0264cf0d2885eeb35c67f0a0bd8d5974a3a36e149112e8c3e74ebf6dde3e4",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse60.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse60.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse61",
@@ -336,7 +423,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "6207571ee0d3650c009cd122339799a5490e674907203045f44967e289b43b43",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse61.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse61.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse62",
@@ -348,7 +438,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "16827d3a0cc109815315bec5f54bf26bd321cb75c48b898408066a4fb5ec36d4",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse62.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse62.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse63",
@@ -360,7 +453,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "ed156276ab94c263a8c7706f3190499fc14b3cf6442cac1a487b14b25f5e8cff",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse63.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse63.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse64",
@@ -372,7 +468,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "56ff9ed5cde74d81e1e4ddcad1cb8b70bd2f4ad679c3c10b0807896bdc4f6e84",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse64.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse64.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse65",
@@ -384,7 +483,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "710c3001d9e721213c1ea6363c162796b8e37ff5797377250be842c63bc9cb42",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse65.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse65.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse66",
@@ -396,7 +498,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "b2b7540fe49e259cdff7bf2e4783e940e6b9d683db588b716353d830fd3c084c",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse66.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse66.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse67",
@@ -408,7 +513,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "c171b79a37d62084bab93f0ae1bf6fbd1e5e4f3bec98be47574347f3bb16ee0f",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse67.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse67.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse68",
@@ -420,7 +528,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "e2892d3de9e6a2851bde0109e8a2267a4ca2a8e0e52b710b324d8cc290a49d41",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse68.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse68.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse69",
@@ -432,7 +543,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "d7bc5e4c0f20ee35b792816ead91595dbc43118b2686c289b0fac52634363e77",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse69.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse69.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse70",
@@ -444,7 +558,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "6d4801bbc05a145450cf4059604b1b089df3329c455e61f3b5ff7ed349d52087",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse70.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse70.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse71",
@@ -456,7 +573,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "0a33ae93652db5eccbf45568e734b2a7d53de514f828466da812c4285bea8e37",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse71.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse71.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse72",
@@ -468,7 +588,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "5428ff287481abe499fe0606d65e434408a928fe56cc6ac07a48dc465aeb0268",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse72.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse72.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse73",
@@ -480,7 +603,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "05da9b1b2289651d7d763b8a0fa965920de2f42c2d5c686c445632fec0e553ed",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse73.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse73.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse74",
@@ -492,7 +618,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "1b7cf473ecb4992d69ac53bc7e6feca34151ad04b07978b9375a7074b04ba12f",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse74.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse74.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse75",
@@ -504,7 +633,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "a736ceb8691c831e575bcd60a4c120aa3cec4bb901ba9e8c76e0e8a1449d9702",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse75.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse75.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse76",
@@ -516,7 +648,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "955d3ad218dbaaac87ef4288ecdea7be86edcdd3f9654ff34b25b872f2f4a9e2",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse76.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse76.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse77",
@@ -528,7 +663,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "36310d20ce559aadcde1350d59131c0b7342121cad7efbf50f5eab7acf921f99",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse77.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse77.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse78",
@@ -540,7 +678,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "03fc7075054da360375dd0c4e24dd3c6dc6984a60b43a9de7d3eea617a35a8c3",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse78.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse78.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse79",
@@ -552,7 +693,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "c931c49132e36b32f18057bfd101e018f81a0190cb9cd1a000f731df0fb7b4e8",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse79.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse79.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse80",
@@ -564,7 +708,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "7146623fbff7474441bcfd0d43fe5dd9a14fe84c4ec0263763013c5f6135ce95",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse80.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse80.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse81",
@@ -576,7 +723,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "c63f109fcf39251d7fab0c870d1462dcbdd43cac1e5d255344e2ce1fea2dfb72",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse81.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse81.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse82",
@@ -588,7 +738,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "95546788f644e03f10640a2d5af5193fa2ac91adeb7b9eddbd0d20c244f3da14",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse82.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse82.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse83",
@@ -600,7 +753,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "839983acbbcc460ad32289a91667dea39a600e1ce1f9648ceb9419fccc49bb55",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse83.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse83.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse85",
@@ -612,7 +768,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "47503042f6ce18b9f1a303d35afef3be00c0c0e269ffc22bcf273853bdd64394",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse85.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse85.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse90",
@@ -624,7 +783,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "b92179412805397c1d5ba7ec073376975acf40f3a53e0e829a9d7356b075e598",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse90.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse90.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuse95",
@@ -636,7 +798,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "1efc7fbd16d075cf2fb3f1342553cfbc65e0777a717c3c778b66fb8e98811719",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse95.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuse95.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "jiuseicu",
@@ -648,7 +813,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "34399989d34a964d63e4c9efafe0635c8913e4a02facc18bf11f1685edf85947",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuseicu.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/jiuseicu.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "justporncom",
@@ -660,7 +828,10 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "da70943813f31b85c9bbe9694a8074921aef1f7aea1751bd97245133201061c1",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/justporncom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/justporncom.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "mc155api",
@@ -672,7 +843,11 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "839a110242a3252aff4582505f5d25590edb36bf95b6c219531adb920a5cbd80",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/mc155api.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/mc155api.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "mc91md",
@@ -684,7 +859,11 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "7b6219cc347aaf792534b83fcf4001c9963efae24b87dbadd9a8d855a41619cc",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/mc91md.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/mc91md.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "mcdadizy1",
@@ -696,7 +875,11 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "f919caf4a6f5b89c36a7aea47f24415a8af5a9298e4ed81da21dc6649850ec7d",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/mcdadizy1.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/mcdadizy1.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "mcdadizy10",
@@ -708,7 +891,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "41b726624436753427ada61ea01ca07a2700aaabe94e11d8825b66017552c79a",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/mcdadizy10.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/mcdadizy10.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "mcdadizy5",
@@ -720,7 +906,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "5abce7cdb3e4ebe915fea8d96d850f2254a8f72b882566a47820238899ddef47",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/mcdadizy5.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/mcdadizy5.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "mclajiaozy",
@@ -732,7 +921,11 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "6283b21d2b7ada8d70792ab7db888f48c1b00350c0ba893a6c6838de0dc57893",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/mclajiaozy.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/mclajiaozy.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "mclajiaozy2",
@@ -744,7 +937,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "fcdb82e87cafb2c1e32a19906d5fbdc65bc347bfb4c5998f22ba7fddcbd8c1cc",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/mclajiaozy2.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/mclajiaozy2.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "porn91y",
@@ -756,7 +952,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "4df8814552b013d508e35840484c65da31dc1b9823d4284158f9dfe42140ce1a",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/porn91y.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/porn91y.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "porn91yorg",
@@ -768,7 +967,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "05011b9c04e709c3cfeeab0c46130ad536e5ad63a993a75c1a2fb4655afac82c",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/porn91yorg.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/porn91yorg.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "porn91ysite",
@@ -780,7 +982,10 @@
       "description": "",
       "apiVersion": 2,
       "sha256": "472eb9119aa5a338c4baf7112a9513cd081e2a0fd1a315da4595993a54645b64",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/porn91ysite.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/porn91ysite.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "pornbimbocom",
@@ -792,7 +997,10 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "17a1fda8725740875ed7b40d6b7ceda9c226fec902b1b5ce3bf9483cd9e77d0d",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/pornbimbocom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/pornbimbocom.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "pornddcom",
@@ -804,7 +1012,11 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "b6b442e20723848a7771fbbc67cc2ebe0825b3020056b79e0e0b58e4c04529e3",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/pornddcom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/pornddcom.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "porntncom",
@@ -816,7 +1028,11 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "45cdb40e6a4caaca257338d5a9688bec5339294ddf18c684005679ea0deeea9c",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/porntncom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/porntncom.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "sheeshfanscom",
@@ -828,7 +1044,11 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "538c3fd13619c6f7dbb4f897a90194311d6184032833388b779e3aa29f3e03e1",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/sheeshfanscom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/sheeshfanscom.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "shooshtimecom",
@@ -840,7 +1060,11 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "1042e7df16214ae02bc99846431291b57eaa5be9efb6be7489fd80cb4a5629f7",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/shooshtimecom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/shooshtimecom.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "stepsonporncom",
@@ -852,7 +1076,11 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "10627305ff93aaea98bfcf6ab283e98c12af29158c89adbb46ebadc3e5997d1e",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/stepsonporncom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/stepsonporncom.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "thothubvip",
@@ -864,7 +1092,11 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "ca50993073e65fb4419027fc28ff524c5bea1c5ee10fe63b4e255fe286f5e3a6",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/thothubvip.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/thothubvip.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "videosxgayscom",
@@ -876,7 +1108,10 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "8785a5322bd3af2ca9fa273039d53e22ab0b3dfbe7404b870d7afe537512abac",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/videosxgayscom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/videosxgayscom.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "viralxxxporncom",
@@ -888,7 +1123,11 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "41daaf3f2e7477c6ccbbd1f0fc5e0a9828a0da1173c7cba1da0359e68cff5505",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/viralxxxporncom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/viralxxxporncom.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "watchpornto",
@@ -900,7 +1139,10 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "b823b75b33ae906a55fa9c82db32c8f2f6010ba9a4efdcdfe19bfc687409a41b",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/watchpornto.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/watchpornto.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "wwwerometv",
@@ -912,7 +1154,10 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "fc48747ef56573f03162e5b37646995b451dab13939e3d9f8031ded6f11c9b58",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/wwwerometv.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/wwwerometv.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "wwwtabooporntv",
@@ -924,7 +1169,10 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "b5df9db042cb79f0705ed7cf882da2cab0d38fe45ba560d0199c0b3949ad5c05",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/wwwtabooporntv.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/wwwtabooporntv.js",
+      "_from": [
+        "①"
+      ]
     },
     {
       "key": "wwwxtvporncom",
@@ -936,7 +1184,11 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "41ddf8ebb9545515f706db48cd185a855ec4ef24257c8b3ee713f425c3b88ff0",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/wwwxtvporncom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/wwwxtvporncom.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "xpeecom",
@@ -948,7 +1200,11 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "c0ee33ee4e3a753f07686707657d594664d343be4dcdf8aa2c2127009593a8c5",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/xpeecom.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/xpeecom.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "zbporn",
@@ -960,7 +1216,11 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "17875d1f0d389e58a1a39bf27a56893d0f819cf2c4f695231d27ddcb6aa31c70",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/zbporn.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/zbporn.js",
+      "_from": [
+        "①",
+        "②"
+      ]
     },
     {
       "key": "zbporntv",
@@ -972,7 +1232,1975 @@
       "description": "综合成人视频，支持最新、热门与搜索",
       "apiVersion": 2,
       "sha256": "707eb1af8cc2152242aae59729508738132a09ae266b634f4a435aae8165e694",
-      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/zbporntv.js"
+      "url": "https://cdn.jsdelivr.net/gh/DXlaboratory/HentaiPark-Sources-CN@main/zbporntv.js",
+      "_from": [
+        "①"
+      ]
+    },
+    {
+      "key": "1boyz",
+      "name": "1Boyz",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "男同成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/1boyz.js",
+      "sha256": "eeb975df6b6aa7de243532c9857a2c0b35e3809695eea62e50fd2879d7144e86",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "3movs",
+      "name": "3Movs",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "欧美色情明星视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/3movs.js",
+      "sha256": "5e9d065f33316545d5cd63c152bb4e4f3b2a510382d2e88d7182b4d5d4a39282",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "ahme",
+      "name": "AhMe",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "综合成人视频站（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/ahme.js",
+      "sha256": "e454ba7fbf93686e3b37aa465c724d385f508250ec33ed3deebaaa624229e215",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "ai2048",
+      "name": "2048AI",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "中文原创 AI 视频、吃瓜黑料与国产成人站，中国内容",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/ai2048.js",
+      "sha256": "5e2c098589d3adc0640d1832cd10d98787a54f4c47073e4b976e7293d37679d7",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "allmatureporn",
+      "name": "AllMaturePorn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "熟女与 MILF 视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/allmatureporn.js",
+      "sha256": "54d28000e38a060193866f6c1a7dad2c9e4563795ef60f780ca7d7cdbbe0c8b5",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "analegg",
+      "name": "AnalEgg",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "肛交主题成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/analegg.js",
+      "sha256": "9ec0a076d8e016a08d5504a31623aa313b87136fb0f72513cc333656412b91c6",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "arabxn",
+      "name": "Arabxn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "阿拉伯语成人视频（阿拉伯内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/arabxn.js",
+      "sha256": "dc2a771965a27b4b9751ae8f08cb9320bab0e35603c2bb2d36e20cf494e36b64",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "asianporn",
+      "name": "Asianporn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "亚洲成人视频（亚洲内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/asianporn.js",
+      "sha256": "3e8be77eace6a42888fca0a6e9fff5b0976ec6f6bb137c63a26411291ac32e3a",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "badnews",
+      "name": "Bad.news",
+      "version": "0.0.2",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "Bad.news 视频内容浏览与搜索。",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/badnews.js",
+      "sha256": "2f27796615a41c3333af3cc175b49d6c118cc4dbae38354f62b2652d04574c83",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "bemyhole",
+      "name": "BeMyHole",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "跨性别与黑人成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/bemyhole.js",
+      "sha256": "82bff4bddd88b4cadaba36eeee8151355406d091b48510e9ed82712186bb64c8",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "bigassporn",
+      "name": "Bigassporn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "丰臀主题成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/bigassporn.js",
+      "sha256": "82483ee4b8195d0f9439995230efb59674ef35afb492e846101a0c94ebb7eb7f",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "bigtitstokyo",
+      "name": "BigTitsTokyo",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "日本巨乳视频（日本内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/bigtitstokyo.js",
+      "sha256": "94844c9542de2a872f3ff02811791778ed4cbfee2f95c3824fe5490caa8b4ca4",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "bilifun",
+      "name": "Bili影院",
+      "version": "0.0.3",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "adult",
+      "description": "Bili-Fun 视频，支持分页、搜索、HLS 播放和原站播放。",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/bilifun.js",
+      "sha256": "f1ee3a2137c3d8a5b97647ed8ec5e6f801f09120ca8b27ed6879755656d8b9d6",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "bitchwithdick",
+      "name": "Bitchwithdick",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "跨性别成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/bitchwithdick.js",
+      "sha256": "a8a8f3cdbacbd7e0045f398d0505783f0ce4078576a73d884e3103c8ec790a43",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "blackporn24",
+      "name": "Blackporn24",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "黑人成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/blackporn24.js",
+      "sha256": "ba844ef7d211be2e77136d287b4f1e8219ed7d9aaa14f56636841c35952d1e01",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "blowjobspro",
+      "name": "Blowjobs.pro",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "口交主题成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/blowjobspro.js",
+      "sha256": "079fd42de0479e91846edaca8e4b259f506b7720c40fb999f3087bb2ac8fbbc2",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "bootyexpo",
+      "name": "Bootyexpo",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "丰臀成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/bootyexpo.js",
+      "sha256": "183e1aa7eba3360c372bfdacc594ad26f4dddfbb32f6ad1932f30d20d63a95e7",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "bukkake",
+      "name": "Bukkake",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "颜射主题成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/bukkake.js",
+      "sha256": "cf8c4489457f0b603bc4ef2d8ca727472fa93e35246924cb1fa68647cae56813",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "camstank",
+      "name": "Camstank",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "直播摄像头成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/camstank.js",
+      "sha256": "b171ec054dbec6056b0975236819c684581f1d577cc0e2e99161a05edecd2638",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "celebsroulette",
+      "name": "Celebsroulette",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "名人裸戏视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/celebsroulette.js",
+      "sha256": "8149d297e172031e309ae16ebb710d1f7c7878125d32064bc61b8fc625810b72",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "cockspy",
+      "name": "CockSpy",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "偷拍男性视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/cockspy.js",
+      "sha256": "1cd849af1631eb0a9b7c78cfd0b498d78dd3a8612ca5254efee40a83ce81c86f",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "cosfuck",
+      "name": "Cosfuck",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "Cosplay 成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/cosfuck.js",
+      "sha256": "4ae2ea8b627e4e9788268f4141f30f423b1a190b2980aa31a119e61d3cdebf41",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "cospie",
+      "name": "Cospie",
+      "version": "0.0.3",
+      "minAppVersion": "0.14.0",
+      "type": "video",
+      "category": "adult",
+      "description": "亚洲 Coser 与素人视频，原生 MP4 播放",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/cospie.js",
+      "sha256": "98db90355a60637e6a5b0b4bb2b268d91f8fe747cef477438776d708b9f7697a",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "darkway",
+      "name": "DarkWay",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "恶搞与成人视频合集（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/darkway.js",
+      "sha256": "b72a0efb46299bba030091718b54fa283115f0dbd52690588bd9ccdcb4da4790",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "diaper",
+      "name": "Diaper",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "尿布恋物视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/diaper.js",
+      "sha256": "28aa9b02091e637c4d92558c1994a3b500d0fcf76e98bbf5477de308f21e1d02",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "ebony8",
+      "name": "Ebony8",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "黑人成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/ebony8.js",
+      "sha256": "74e8ca0dec2f52d253a38063ecb8608c168bf82a028df45cd08078848def7bc3",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "empflix",
+      "name": "EMPFlix",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "综合成人视频，支持精选、最新、评分、分类与搜索（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/empflix.js",
+      "sha256": "f3914424c831aabfa067fbd43c4d415c3ef83beccc2dd4f96497bd23db7bc211",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "eropornx",
+      "name": "Eropornx",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "综合成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/eropornx.js",
+      "sha256": "e81f1ac51e94f6cc57c405f5aea63bbc2f9f8afaf7d7eceb8a4ac59a118557b3",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "faapy",
+      "name": "Faapy",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "高清成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/faapy.js",
+      "sha256": "95624c5337c3a85c2d5488bf050099a23d150d9826ed01d83f4d3c735c1303b8",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "fapgoat",
+      "name": "FapGoat",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "高清成人视频与明星（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/fapgoat.js",
+      "sha256": "74f222f541fa9235959ddda2517a8d6867afddeb49eaab757ed7e2aeaf7e6297",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "faplex",
+      "name": "Faplex",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "恋物成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/faplex.js",
+      "sha256": "69beb6cce55442fd51e8a61f3d13a3275cff9a9fe6f625d745697972c48db701",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "faptap",
+      "name": "Faptap",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "互动成人视频与脚本（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/faptap.js",
+      "sha256": "e2180a50d06e5b5ebf4cfa1fd69922183bed508d8e82830d1c854079d286ed67",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "femdomvc",
+      "name": "FemdomVC",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "女性主导成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/femdomvc.js",
+      "sha256": "9b6383fb89fe5818ef478c90adab82b18c42accd2564a39ba3ab73e1db703ad2",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "freeporn8",
+      "name": "FreePorn8",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "综合成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/freeporn8.js",
+      "sha256": "41249c050ea1adf36aaade5fee06f1943a59c03233ebb3c8b659b3f93083a42a",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "gayhub",
+      "name": "GayHub",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "男同成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/gayhub.js",
+      "sha256": "696a1b3dccac375a0565f269a38c0e33d1a1282100d9e25812f41cea8c71e78e",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "gayvids",
+      "name": "Gayvids",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "男同成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/gayvids.js",
+      "sha256": "cbf5e61172a2b6d1c793b00e3338b115f6affdfdf99fd23725ecde3ec8b59c1c",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "gayxo",
+      "name": "Gayxo",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "男同成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/gayxo.js",
+      "sha256": "552dcd7e90f83d34a7cc580fa54e4321c9aa145da90393e59714fea67b0bf42e",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "giantess",
+      "name": "Giantess",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "女巨人恋物视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/giantess.js",
+      "sha256": "48e956d5b9d89ce7012b1a4e9f6a46032d2e9fb4da5cba66fd3486d49fe5f214",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "hardcoreville",
+      "name": "Hardcoreville",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "硬核成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/hardcoreville.js",
+      "sha256": "e09291e1f886f4385e9eaa9301ab451e68d4e568888087049ec5fed235523754",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "hardsexvids",
+      "name": "HardSexVids",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "欧美硬核成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/hardsexvids.js",
+      "sha256": "01d8271b612099688989e6abc126a9e1dcf4c9607d2815cb721aad39c2e1919e",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "hentaimoon",
+      "name": "HentaiMoon",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "成人动漫视频（日本内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/hentaimoon.js",
+      "sha256": "4e8b2cb8f9d1597f4d15b66d8a91117e91f17d7399ad8a9d9fecfe3e086232d9",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "hornyfap",
+      "name": "Hornyfap",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "裸体内容合集（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/hornyfap.js",
+      "sha256": "c66b51f9f13617ffc6583bfbc8965813ff6b7a7d175118733f60d98241deac07",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "hornysharks",
+      "name": "HornySharks",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "OnlyFans 泄露视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/hornysharks.js",
+      "sha256": "9eb9a054ae9e06821eda4aab546074bc50ec36e4a147270bb5edbe372bb5dd67",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "hypnosis",
+      "name": "Hypnosis",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "催眠题材成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/hypnosis.js",
+      "sha256": "680436ec7801ff8304fd14c0fafc0c95cb58f88c6fc158256affa936220ab65c",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "japanwhores",
+      "name": "JapanWhores",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "日本成人视频（日本内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/japanwhores.js",
+      "sha256": "9bb37190d3e1f315b92826a7cba05089bc92db668f6e3f518cff4e408cae420b",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "javbangers",
+      "name": "JavBangers",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "日本 JAV 视频（日本内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/javbangers.js",
+      "sha256": "f2b76bb6af22494cfcd350010716ba0f85c52bc41dd376df6a7ebfb763830f22",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "javsiri",
+      "name": "Javsiri",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "日本 JAV 视频（日本内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/javsiri.js",
+      "sha256": "112eac640bac65366e1f573450b718f686a4a3fec498d129acda3e997165888e",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "justporn",
+      "name": "JustPorn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "综合成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/justporn.js",
+      "sha256": "67c5348ebb1ad9e4dc33baad654fadaf474003f35ab39cb532c2a2e4f33606a6",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "lesbian8",
+      "name": "Lesbian8",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "女同成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/lesbian8.js",
+      "sha256": "bc505b3ba336f707e7be24d997ccfd19b98b6b89b9c1bf1088d81c9bdd3562bf",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "lesbianporn8",
+      "name": "LesbianPorn8",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "女同成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/lesbianporn8.js",
+      "sha256": "4761d699c4daa2abf63933bf5d136d42e225598bfd70871cd98e442cf205d98e",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "lipovonche",
+      "name": "Lipovonche",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "偷拍成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/lipovonche.js",
+      "sha256": "31b74053f2e9c8c5fb752e85e4c7e16f92b1c31e36689d6f30e07035ff08f218",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "milfporn8",
+      "name": "MilfPorn8",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "MILF 成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/milfporn8.js",
+      "sha256": "e2dac310ff2bd0f75e0e78c66106f0bac71233b5d285cc82dbfd4be02e5f7574",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "milkgay",
+      "name": "MilkGay",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "男同素人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/milkgay.js",
+      "sha256": "3864c06e0ea0bdc14102eb663489293493d5a4aa72fd6252978657a66de9e713",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "modporn",
+      "name": "Modporn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "综合成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/modporn.js",
+      "sha256": "c765d1bab21550e645ad033d2e20eb2fdbf3a0186856a801f5b480658d8a2676",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "momslust",
+      "name": "Momslust",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "熟女与 MILF 视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/momslust.js",
+      "sha256": "9edb86173e077f10182f882853f5c4f753da4e8ae0c04d678ed1df6c80a0de16",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "myporntape",
+      "name": "Myporntape",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "素人自拍视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/myporntape.js",
+      "sha256": "6e14308bd31d9101e1b6d83cc7ed3e3eca88ae6a008cb5448c29bf60d284caa7",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "mzansipornvideos",
+      "name": "Mzansipornvideos",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "南非黑人成人视频（南非内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/mzansipornvideos.js",
+      "sha256": "1eacce7f9eae033ae4c04a786ecd3e6f14a7ba034d1c6685196b4a56efb4745e",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "notfans",
+      "name": "Notfans",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "OnlyFans 泄露视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/notfans.js",
+      "sha256": "febd366851987c025497d60d902dd3b6523cb226fdfb7363abbad13cd7f49aca",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "nudecelebgifs",
+      "name": "Nudecelebgifs",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "名人裸戏 GIF（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/nudecelebgifs.js",
+      "sha256": "8a59d8414fc06f20b014fd205a332dd0c997ee18876c559a28bb4363ce487a2f",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "pervertslut",
+      "name": "Pervertslut",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "综合成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/pervertslut.js",
+      "sha256": "ac9443f72ec56900d064eb3315be6402aaf16894fe6c9f4e3b94f0e1a131a000",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "pmvhaven",
+      "name": "PMVHaven",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "PMV 音乐剪辑视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/pmvhaven.js",
+      "sha256": "b86e677e05f99d4a9a6cfa81a740238de37f1f815a9e6c781c639a82b649974d",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "porn2all",
+      "name": "Porn2All",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "综合成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/porn2all.js",
+      "sha256": "0143fbaf52337436e84a6d532c9130be358b3bf0ede1058f3562cbd7a235b9c7",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "porn4fans",
+      "name": "Porn4Fans",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "OnlyFans 视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/porn4fans.js",
+      "sha256": "6703533aeb40e842ffbabbdf986d79c05c2b9e81b4c0fd5a5258bc7496c0890c",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "pornbado",
+      "name": "Pornbado",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "非洲成人视频（非洲内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/pornbado.js",
+      "sha256": "dbdb4891833c473a9029b682c6b37d8c634660eb0ff61ecff84c80aa9a3d4949",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "pornbrits",
+      "name": "PornBrits",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "英国成人视频（英国内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/pornbrits.js",
+      "sha256": "6a71eaa0fd573c959e851352e7e4500894dcc061d0c03bf8af77a04151abc991",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "porneff",
+      "name": "Porneff",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "高清成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/porneff.js",
+      "sha256": "573256547aac01576fd142c6602647e1b47f027707eb0ad5e8d1d0d2a57f7856",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "pornekip",
+      "name": "PornEkip",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "素人与创作者视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/pornekip.js",
+      "sha256": "1512a47e4365cb14bc844b0816db496fa699c0ef862ab988143f355ee96aac19",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "pornhat",
+      "name": "PornHat",
+      "version": "0.0.2",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "高清成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/pornhat.js",
+      "sha256": "5616e1c603cea22313e42587ebf13845bd6413366fcbf8f13e0e47db0190cce1",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "porno24",
+      "name": "Porno24",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "德国素人成人视频（德国内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/porno24.js",
+      "sha256": "74d575ba558aca0cfbe3e6a444a971271b3c16e0b51bcdcac4a4e2a79544db02",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "porntv",
+      "name": "PornTV",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "PornTV 视频浏览、搜索与原站播放。",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/porntv.js",
+      "sha256": "4a683812c65d6fbe9b27775f4253e1f272ea9d098fe3ef92398f0ee450e60b2b",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "pornxpert",
+      "name": "Pornxpert",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "高清成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/pornxpert.js",
+      "sha256": "0ddd91b98d02adfa85803784c79a0af6323cd12e7747b59f9e1afa1a983d0500",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "preggo",
+      "name": "Preggo",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "孕妇成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/preggo.js",
+      "sha256": "a9cfd7c75756ae6d9192b0e10fc0d59c1469e36460aa7af07ed16fc2975e16f6",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "punishbang",
+      "name": "PunishBang",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "BDSM 惩罚主题视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/punishbang.js",
+      "sha256": "447aa7bd55d93001681e461474b4c30d615da2bea71ef1fa941a89a2c3bb208d",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "realdeepfakes",
+      "name": "Realdeepfakes",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "Deepfake 成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/realdeepfakes.js",
+      "sha256": "e01c2c5e1d7d20521e67f2fe2b6865b64b350934df7559721a1d4abfb7c19270",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "rudeguyz",
+      "name": "RudeGuyz",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "男同成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/rudeguyz.js",
+      "sha256": "f235efdebca5794de9cdaa2d98810c9dbcc5b06f7effac5b920b0d1aabab34fe",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "ruleporn",
+      "name": "RulePorn",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "综合成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/ruleporn.js",
+      "sha256": "abd282d8579e26d76301b897844582f895d0939219660870cd0619ae6b5ef51b",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "sexnyk",
+      "name": "Sexnyk",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "阿拉伯语成人视频（阿拉伯内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/sexnyk.js",
+      "sha256": "7b54bd54cc10b03401b3ac63e813489e6667962d7bec1e7d7e7056d45e8c2240",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "shareanynudes",
+      "name": "ShareAnyNudes",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "裸体内容合集（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/shareanynudes.js",
+      "sha256": "f8e3189f051a4020c6372320cf2b058fd2be156b8e6589628c813722057defe9",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "shemale6",
+      "name": "Shemale6",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "跨性别 OnlyFans 视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/shemale6.js",
+      "sha256": "f1496694c99803e72d973c89c5a0a58982d1feb896d394c1e362cef92f2cc355",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "spanked",
+      "name": "Spanked",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "打屁股恋物视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/spanked.js",
+      "sha256": "a1fd246fdea454c8661b70f411ed0651f4821bfcce0de69e9da58dcc3d8b4581",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "stouteschatten",
+      "name": "StouteSchatten",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "荷兰成人视频（荷兰内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/stouteschatten.js",
+      "sha256": "c24f8d36e7e4b6cacc2bf0d6c27b34ce98e6d79b32e02326bb4173faa44569b5",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "sunporno",
+      "name": "SunPorno",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "综合成人视频（巴西内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/sunporno.js",
+      "sha256": "5b280ee342fdb89ebd3fd1bbd11dac7843239940bc19caf2ceb18127194a725c",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "taboopornto",
+      "name": "TabooPorn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "禁忌题材成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/taboopornto.js",
+      "sha256": "2521533135a374f334f589b90b034a1b57959780ca35d8de87b10a2f99edcd54",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "teenager365",
+      "name": "Teenager365",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "少女成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/teenager365.js",
+      "sha256": "8d75398bc6793e293d384254dab440f6f290aca595cf6a2521724dcc2c920e1f",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "teenporn24",
+      "name": "TeenPorn24",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "少女成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/teenporn24.js",
+      "sha256": "52fb3cece3335c35d095d0a3859ee3e14cb0df0dc262fa382fee7e779b33177b",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "thematureporn",
+      "name": "Thematureporn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "熟女成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/thematureporn.js",
+      "sha256": "89dc197b230a6f3be2b0128cc1dfac40566cef0e2567bc07793d94be306fc3ae",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "thepornarea",
+      "name": "ThePornArea",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "摄像头成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/thepornarea.js",
+      "sha256": "f46937d79f02519a6c839bd2eaa860a883dbda88e50df0e625fb6a5b76509f75",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "theyarehuge",
+      "name": "TheyAreHuge",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "欧美巨乳视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/theyarehuge.js",
+      "sha256": "0f5adc0f19e08499c6e72655f30b30d76857ba3edd26b3c39ed1a1ec050a5dae",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "tickle",
+      "name": "Tickle",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "挠痒恋物视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/tickle.js",
+      "sha256": "0c96f9aecf94ede4d6e4f06f835c5c2a181e8eb722adc6b221af188f765fbc51",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "tnaflix",
+      "name": "TNAFlix",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "综合成人视频，支持精选、最新、评分、分类与搜索（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/tnaflix.js",
+      "sha256": "2db226cad424bae2698eee7dff67505477c4dfe24fb0994a667390418d88e4b0",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "tokyomotion",
+      "name": "Tokyo Motion",
+      "version": "0.0.2",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "日本素人视频（日本内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/tokyomotion.js",
+      "sha256": "4a741d7bfd2bdb143e80070c7c425176789c09fd9094b3adee2d3ed9e53cec24",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "trash",
+      "name": "Trash",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "排泄恋物视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/trash.js",
+      "sha256": "980bbf9e22307a6b246f8a01d14b906d52210af80188d027da728ffbd1de51af",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "watchporn",
+      "name": "WatchPorn",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "MILF 与家庭题材视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/watchporn.js",
+      "sha256": "4d024d321485766fefb9c12ab7ee305e4dad90170a61e94d9585b9a115f7f77f",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "whoreshub",
+      "name": "Whoreshub",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "高清成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/whoreshub.js",
+      "sha256": "b02fafa183547c34532398a3d85635c0588c3b7a5b099c764c1e2c06c26e3eba",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "x134",
+      "name": "134X",
+      "version": "0.1.0",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "推特成人长视频聚合，支持热门、精选、搜索与多清晰度原生播放",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/x134.js",
+      "sha256": "e19aedebc5546c416ad836242f2a26e29b9edd6dea05f1caa2e3f678193596bc",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "xbondage",
+      "name": "Xbondage",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "捆绑恋物视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/xbondage.js",
+      "sha256": "75d3d0b11c8d1d1ac36b1fb469914bf4ebdc857f8a1559f4a785b0f3aba6aff3",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "xfights",
+      "name": "Xfights",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "摔跤与性爱视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/xfights.js",
+      "sha256": "ff82694c8c5e8b8630e48932b2124154ec4f2e651a1ca382f8ae2e76b9509a13",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "xnxx",
+      "name": "XNXX",
+      "version": "0.0.1",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "综合成人视频，支持月度最佳、最多观看与搜索（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/xnxx.js",
+      "sha256": "71bf059b040bdf0d5333e0860e69b232798bb8af1411f2d81b5d2492a76ad249",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "xozilla",
+      "name": "Xozilla",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "高清成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/xozilla.js",
+      "sha256": "909db69ecae343671546960498a71f11bf408d3b3edc03278cba9dd935613980",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "xshemaletv",
+      "name": "xShemale",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "跨性别成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/xshemaletv.js",
+      "sha256": "60c2081ca22c5c9b36b4809be05430c049669b84b5b382f12d4823c340a2e30d",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "xstream",
+      "name": "Xstream",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "OnlyFans 与素人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/xstream.js",
+      "sha256": "6dec194576b3f84481f1c10637e6b417b956952369022c83450beb03fe0fa13a",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "xxbrits",
+      "name": "XXBrits",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "英国成人视频（英国内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/xxbrits.js",
+      "sha256": "ade384744204fa752060e9437a3d9e25c262f191ce8d830cff85fea8b948a593",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "xxthots",
+      "name": "Xxthots",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "OnlyFans 泄露视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/xxthots.js",
+      "sha256": "eaae18fb93b407302c89db973fdc64252ccaeecfe7bbe8add8c4da63eedbea6d",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "yespornvip",
+      "name": "Yesporn",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "综合成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/yespornvip.js",
+      "sha256": "46118209ea8a92447e889bfcfa0d5e68c856786bf9c18be3a0f2aaf6ac45a035",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "yesvids",
+      "name": "Yesvids",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "综合成人视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/yesvids.js",
+      "sha256": "6606466808612eb82b7cb1882c7f60abdb18fd79dc732a3c0e66b1de213202ea",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "yourporndump",
+      "name": "Yourporndump",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "adult",
+      "description": "素人自拍视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/yourporndump.js",
+      "sha256": "2cf7d996d92bcd0dc3f38cb6cdb6eef4114b868242b5c6860491c3a6e43e150c",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "javfc2",
+      "name": "JAVFC2",
+      "version": "0.0.7",
+      "minAppVersion": "0.14.0",
+      "type": "video",
+      "category": "jav",
+      "description": "JAV FC2 视频，最新与排行，原生 HLS 播放",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/javfc2.js",
+      "sha256": "f4c9f2f6b396035482a8a4707e93548bff2910fc6595a6f020f966c31a85c7fa",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "javgg",
+      "name": "JAVGG",
+      "version": "0.0.6",
+      "minAppVersion": "0.14.0",
+      "type": "video",
+      "category": "jav",
+      "description": "JAV 视频，最新优先，支持关键词搜索；三条播放线路经外壳页加载",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/javgg.js",
+      "sha256": "22f4f7199703f10d093cffbb6f6f7e2db2e7b79b87101aa6bd9920f54f05a724",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "javhdtv",
+      "name": "javhd高清影院",
+      "version": "0.0.2",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "jav",
+      "description": "中文字幕日本 AV 在线站（日本内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/javhdtv.js",
+      "sha256": "5474929f8531cc88228c65b0582efb2b8cab5cff29004214222000fc8c18a592",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "kissjav",
+      "name": "KissJAV",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "jav",
+      "description": "韩日成人视频（韩国/日本内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/kissjav.js",
+      "sha256": "d55c87075aabac96076b2b9091692ad6e6754de0e3a0f8f08f398fdec0db3272",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "pornavhd",
+      "name": "PornAVHD",
+      "version": "0.0.2",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "jav",
+      "description": "PornAVHD 视频浏览与原站播放。",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/pornavhd.js",
+      "sha256": "accaedb80aa792a9694769bd5e677a38445090f590b2cbba5553712a2cb67155",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "vlxx",
+      "name": "VLXX",
+      "version": "0.1.7",
+      "minAppVersion": "0.15.0",
+      "type": "video",
+      "category": "jav",
+      "description": "Danh sách và thông tin video VLXX",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/vlxx.js",
+      "sha256": "94af0945c0efce16c8a9ab8174819f75dfa6d739b6994f2d68bb1f59a94dae15",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "camstreams",
+      "name": "CamStreams",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "recording",
+      "description": "摄像头录播视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/camstreams.js",
+      "sha256": "42ff64b176d3bb5686ed110ecd52bcd7eb9bc67cfb7bd4d3b9cbc4f0c3c5fbd4",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "camwhores",
+      "name": "CamWhores",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "recording",
+      "description": "摄像头录播视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/camwhores.js",
+      "sha256": "c3e4d1a5546af4307723edb60645cb3de267ed3cdc2e648c9e43dc12830268f6",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "cloudbate",
+      "name": "CloudBate",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "recording",
+      "description": "Chaturbate 录播（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/cloudbate.js",
+      "sha256": "a674d838e2089536df4bf3d2256ed1b8c038025971a74ff7e34c56b53d143990",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "gay4cam",
+      "name": "Gay4Cam",
+      "version": "0.0.3",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "recording",
+      "description": "男同摄像头录播（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/gay4cam.js",
+      "sha256": "e017c8d7f443fd4aa989c26cd849066754b3ae1361da9c41e0f80d9cfab10e18",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "jinricp",
+      "name": "JinriCP",
+      "version": "0.0.4",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "recording",
+      "description": "JinriCP 录播目录，按文件夹选集读取 m3u8。",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/jinricp.js",
+      "sha256": "a1392095592204cb065f7ef2d1eae7aac790346386f5f6f2bd9274a5fa808645",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "kbj",
+      "name": "KBJ.im",
+      "version": "0.0.3",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "recording",
+      "description": "KBJ.im 韩国主播录播。",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/kbj.js",
+      "sha256": "af43e8a4e1f36c23c8efcdbab64713d76530b3ea26eb6e19eb046974cac3ee9e",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "kbjfree",
+      "name": "KBJFree",
+      "version": "0.0.3",
+      "minAppVersion": "0.9.2",
+      "type": "video",
+      "category": "recording",
+      "description": "KBJFree 韩国 BJ 直播录像，支持最新、热门、分类与搜索（正片需会员，请在原站播放）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/kbjfree.js",
+      "sha256": "7d48a4157490823eac696c34b5ed30942d0119da43d766e0da7f544c27bb9482",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "sexbjcam",
+      "name": "sexbjcam",
+      "version": "0.0.3",
+      "minAppVersion": "0.9.2",
+      "type": "video",
+      "category": "recording",
+      "description": "sexbjcam 韩国 BJ 与网红摄像头录像，支持最新、分类、搜索与站内播放",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/sexbjcam.js",
+      "sha256": "936740a27dc2cd33424957dfc4f5c15df7b4681d7aa5f9089e56425cdff19b0a",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "sexkbj",
+      "name": "SexKBJ",
+      "version": "0.0.4",
+      "minAppVersion": "0.9.2",
+      "type": "video",
+      "category": "recording",
+      "description": "SexKBJ 韩国 BJ 摄像头录像，支持最新、分类、搜索与站内播放",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/sexkbj.js",
+      "sha256": "15bd51eb52eebac4a10064e84598cabf50ef534e9e278ecfc392dc90d4610127",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "thebjav",
+      "name": "thebjav",
+      "version": "0.0.3",
+      "minAppVersion": "0.9.2",
+      "type": "video",
+      "category": "recording",
+      "description": "thebjav 韩国 BJ 直播录像，支持最新、分类、搜索与站内播放",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/thebjav.js",
+      "sha256": "84f961c87a61698d7223b9713692bae4e8e5e88c427faad16cc4cfb590ee02c2",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "xhomealone",
+      "name": "XHomeAlone",
+      "version": "0.0.4",
+      "minAppVersion": "0.13.6",
+      "type": "video",
+      "category": "recording",
+      "description": "摄像头录播视频（欧美内容）",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/xhomealone.js",
+      "sha256": "87d736405ef5baf8cd1e2db2b1f1532b32c43f09966c1b2858a790d877a9f94b",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "asmroger",
+      "name": "ASMROGER",
+      "version": "0.0.6",
+      "minAppVersion": "0.14.0",
+      "type": "video",
+      "category": "asmr",
+      "description": "R18 ASMR 音声与真人类影像，支持分类浏览、关键词搜索与多线路播放",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/asmroger.js",
+      "sha256": "8a60382d96b1db6349c14a1a38ca978c56fed2059590612bde7a4dbff20ce2bf",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "hentaiz2",
+      "name": "HentaiZ",
+      "version": "0.1.18",
+      "minAppVersion": "0.15.0",
+      "type": "video",
+      "category": "anime",
+      "description": "Hoạt hình 2D/3D: danh sách và thông tin phim",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/hentaiz2.js",
+      "sha256": "8063cb50cd0f301f9cbb90f5db0a6f592a8abee4c1b4d1ab03931a9a28bf9d14",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "hstream",
+      "name": "HStream",
+      "version": "0.0.2",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "anime",
+      "description": "HStream 里番视频，支持搜索和原站播放。",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/hstream.js",
+      "sha256": "1d9eef81adcb714213108152850b6b1f2c504c5fc6e95ecadd99ea030b2470db",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "cosxive",
+      "name": "CosXive",
+      "version": "0.0.3",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "shortvideo",
+      "description": "CosXive 公开 Cosplay 短视频排行、趋势与新着。",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/cosxive.js",
+      "sha256": "ce8e2263b5984442e5c9de1a3b317084db404d267b364e1fc2f96707a52024a7",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "twitthub",
+      "name": "TwitHub",
+      "version": "0.0.6",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "shortvideo",
+      "description": "TwitHub 公开 Twitter 短视频，支持分页、搜索和短时播放线路。",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/twitthub.js",
+      "sha256": "94a8fe083e8c9793934ed1f3952081544113fe345ebb6a44a076fe3a541b1df9",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "twixive",
+      "name": "Twixive",
+      "version": "0.0.3",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "shortvideo",
+      "description": "Twixive 公开 Twitter 短视频排行、趋势与新着。",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/twixive.js",
+      "sha256": "304f5b65715eb108bd335570782c4a4059e280aaaae67e7a54bc9faa03424de9",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "xiaohuangniao",
+      "name": "小黄鸟",
+      "version": "0.1.2",
+      "minAppVersion": "0.1.0",
+      "type": "video",
+      "category": "other",
+      "description": "小黄鸟公开 Twitter 帖子，支持图文与视频；站点页可切换短视频模式。",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/xiaohuangniao.js",
+      "sha256": "6e475b404b65add09a0bf83a33e08122da89c4b2cb9333ad0c59dd6e2594bf76",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
+    },
+    {
+      "key": "xidofoo",
+      "name": "x豆视频",
+      "version": "0.0.7",
+      "minAppVersion": "0.14.0",
+      "type": "video",
+      "category": "shortvideo",
+      "description": "Reddit 竖屏短视频，最新/热门/上升与多个频道，原生 MP4 播放",
+      "url": "https://raw.githubusercontent.com/sucipnoto5-bit/hentaipark-thirdparty/e1bcaf38ccf79c2bca31847c1fc994a11d15de27/assets/sources/xidofoo.js",
+      "sha256": "ea0201275db434a26f6f6d238bf7d8d40275cd79c36ae11147eac7315c6d307b",
+      "apiVersion": 2,
+      "_from": [
+        "②"
+      ]
     }
   ]
 }
